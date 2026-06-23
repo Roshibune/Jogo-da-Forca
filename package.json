@@ -1,0 +1,13 @@
+{
+  "name": "jogo-da-forca",
+  "version": "1.0.0",
+  "description": "Jogo da forca em JavaScript",
+  "main": "forca.js",
+  "scripts": {
+    "start": "node forca.js"
+  },
+  "keywords": [],
+  "author": "Letícia Grazielly Silva Campos",
+  "license": "MIT",
+  "type": "commonjs"
+}
